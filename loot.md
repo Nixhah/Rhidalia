@@ -6,7 +6,7 @@ As you can see, Cotos has appropriated most of the loot with his long, spindly f
 Longsword +1 (Altan Ordu sabre)  
 Chainmail +2 (Altan Ordu)  
 Ring of Invisibility (1/day)   
-Yassan Compound Bow (shortbow range but 1d8) 
+Yassan Compound Bow (shortbow range but 1d8)   
 Wand of Magic Missile
 Boots of Elvenkind  
 Shortsword +1 (Yassan)  
@@ -17,7 +17,8 @@ Brooch of Shielding (35 pts magic missile damage)
 6 Yassan Poisoned Arrows  
 residue of nastiness in a vial (DC 14 dex save vs poisoned)   
 Scroll of Misty step - spend 1 pt of library faction for false afterimage    
-Starting Items  
+Starting Items 
+3 bags of ball bearings 
 Champion Warhorse "Fuss" in Chain Mail(28 hp, 14 con, 16 AC, 1/day go to 1 hp when dropped)  
 Vaghalter Mercy - dagger that prevents resurrection  
 High abyssal spellbook - expend written spell to cast - used wall of force, remove curse - (dig, dimension door, fire shield, ice storm, charm monster, animate dead, wall of iron, teleport, stone to flesh, anti-magic shell)  
