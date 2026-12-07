@@ -5,25 +5,25 @@ As you can see, Cotos has appropriated most of the loot with his long, spindly f
  Pearl worth 100 gp (for Identify)  
 Longsword +1 (Altan Ordu sabre)  
 Chainmail +2 (Altan Ordu)  
-Ring of Invisibility (1/day)  
-Wand of Magic Missile (7 charges, no recharge)  
-Yassan Compound Bow (shortbow range but 1d8)    
-Potion of Extra Healing (1d8 x3 or 3d8+3)   
+Ring of Invisibility (1/day)   
+Yassan Compound Bow (shortbow range but 1d8)   
+Wand of Magic Missile
 Boots of Elvenkind  
 Shortsword +1 (Yassan)  
 Medalion of the Triple Obelisk, the gate - not yet - save vs sleep if at most 4 HD - on Fuss
-Spellbook(Darkness, Suggestion, Shield, Illusory Script, Unseen Servant, Sleep, Silent Image, Find Familiar, Identify, Grease, Hypnotic Pattern, Magic Circle, Augury, Hold Person, Disguise Self, Counterspell, Dispel Magic, Leomund's Tiny Hut, Sleet Storm, Speak w/ Dead, Slow, Sending, Enhance Ability, Misty Step, Clairivoyance, Major Image, Fire Trap, Feather fall, Charm on steroids (permanent-ish))  
+Spellbook(Darkness, Suggestion, Shield, Illusory Script, Unseen Servant, Sleep, Silent Image, Find Familiar, Identify, Grease, Hypnotic Pattern, Magic Circle, Augury, Remove Curse, Hold Person, Disguise Self, Counterspell, Dispel Magic, Leomund's Tiny Hut, Sleet Storm, Speak w/ Dead, Slow, Detect Thoughts, Sending, Enhance Ability, Misty Step, Clairivoyance, Major Image, Fire Trap, Feather fall, Charm on steroids (permanent-ish))  
 Brooch of Shielding (35 pts magic missile damage)   
 5 Yassan Thunder Arrows  
 6 Yassan Poisoned Arrows  
 residue of nastiness in a vial (DC 14 dex save vs poisoned)   
 Scroll of Misty step - spend 1 pt of library faction for false afterimage    
-Starting Items  
+Starting Items 
+3 bags of ball bearings 
 Champion Warhorse "Fuss" in Chain Mail(28 hp, 14 con, 16 AC, 1/day go to 1 hp when dropped)  
 Vaghalter Mercy - dagger that prevents resurrection  
-High abyssal spellbook - expend written spell to cast - used wall of force, remove curse - (dig, dimension door, fire shield, ice storm, charm monster, animate dead, teleport, cone of cold, wall of iron, stone to flesh, anti-magic shell)  
-Low abyssal spellbook- expend written spell to cast - used arcane lock - (read magic, burning hands, write, dancing lights, enlarge, friends, spider climb, hold portal, levitate, invisibility, wizard lock, locate object, knock, explosive runes, fly, blink, protection from normal missiles)  
-
+High abyssal spellbook - expend written spell to cast - used wall of force, remove curse - (dig, dimension door, fire shield, ice storm, charm monster, animate dead, wall of iron, teleport, stone to flesh, anti-magic shell)  
+Low abyssal spellbook- expend written spell to cast - used arcane lock - (read magic, burning hands, write, dancing lights, enlarge, friends, spider climb, hold portal, levitate, invisibility, wizard lock, locate object, knock, explosive runes, fly, blink, protection from normal missiles, Counterspell x2, hypnotic pattern, fireball x2)  
+burned-ish: Scroll of Teleportation Circle - connects to somewhere near bone hill
    
       
 ## De Vere
