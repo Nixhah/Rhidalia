@@ -6,6 +6,8 @@ Armax - short captain in the guard
 Falbor - archer, captain in the guard
 Tesh - guard
 
+who tf is 7-legs the giant phase spider
+
 ## Vaghulter(Rakshasa)
 Oscar: midget & underling, at Abraham's Inn  
 Where is Vulcifer  

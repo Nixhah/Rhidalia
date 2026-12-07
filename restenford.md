@@ -64,9 +64,6 @@ Prelate: Yorick
 ## Druids
 Almax: druid and truest Ridalian.   
 Felwin: cohort of the de Vere's, familiar is owl.
-
-## The Docks
-Zardhal: Baitmonger and spy of Duke Creyton.
     
 Ardo "Singer": drow order cleric, Talis Inquisitor.   
 
